@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+06-tsne-visualization/pca_vs_tsne.png
